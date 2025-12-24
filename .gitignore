@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.python-version
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env vars
+.env
+
+# Local vector store / temp data
+data/memory_store/
+
